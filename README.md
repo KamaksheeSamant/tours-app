@@ -1,7 +1,7 @@
 # App Generated to browse available tours 
 
 This project is an implementation of server-side rendering with Node.js, Express.js, and MongoDB using the Mongoose driver. The UI is designed to load server-side, which improves the initial page load time and search engine optimization. 
-This app has been created to practically implement and learn specified technologies..
+This app has been created to practically implement and learn specified technologies.
 
 ## Installation
 
